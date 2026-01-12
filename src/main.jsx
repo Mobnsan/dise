@@ -1,10 +1,9 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import JeuDe from './JeuDe.jsx'
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./components/App";
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <JeuDe />
-  </StrictMode>,
-)
+const element = document.getElementById("root");
+const root = ReactDOM.createRoot(element);
+root.render(<App />);
+
+
